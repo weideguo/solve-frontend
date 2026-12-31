@@ -1,6 +1,6 @@
 <template>
   <Form ref="constrictForm" :label-width="realLabelwidth" :model="formItem" :rules="formValidate">
-    <p v-if="JSON.stringify(formItem) === '{}'" style="text-align: center">{{nullInfo}}</p>
+    <p v-if="formKey.length === 0" style="text-align: center">{{nullInfo}}</p>
     <div v-else>
       
       <FormItem v-for="k in formKey" :prop="k" :key="k" :label="k">
